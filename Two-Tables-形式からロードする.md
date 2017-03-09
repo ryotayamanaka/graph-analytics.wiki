@@ -1,6 +1,6 @@
 データベースからデータをロードする際、データベースのプロパティ・グラフからではなく、ノード表＆エッジ表からなる「Two Tables 形式」を用いることも可能。この方法は、既存の表データから（ピボット変換せずに）データをロードできるので便利だが、ノードとエッジのプロパティが表の列に対応するので、ノードやエッジに様々なタイプがある場合は、それらを同じ表で管理するのは煩雑になるので、プロパティ・グラフ（とそれを管理する Java API）を使った方がよいと考えられる。
 
-[PGX 2.3.1 Document](https://docs.oracle.com/cd/E56133_01/2.3.1/reference/loader/database/two-tables-rdbms-format.html)
+[PGX 2.3.1 Document: Oracle Two Tables RDBMS Format](https://docs.oracle.com/cd/E56133_01/2.3.1/reference/loader/database/two-tables-rdbms-format.html)
 
 このドキュメントには書かれていないが、エッジ表に「EL」という列がエッジのラベルに対応している模様。
 
