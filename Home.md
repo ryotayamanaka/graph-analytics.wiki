@@ -1,1 +1,1 @@
-Welcome to the graph-analytics wiki!
+この Wiki には、Oracle のグラフ分析技術について、ドキュメントの補足となる情報やドキュメントを参照する際に役立つ情報を日本語で記載しています。
