@@ -4,23 +4,25 @@
 
 このドキュメントには書かれていないが、エッジ表に「EL」という列がエッジのラベルに対応している模様。
 
-    CREATE TABLE ttf_nodes (
-      vid NUMBER(10)
-    , vp1 VARCHAR2(255)
-    , vp2 VARCHAR2(255)
-    );
+```
+CREATE TABLE ttf_nodes (
+  vid NUMBER(10)
+, vp1 VARCHAR2(255)
+, vp2 VARCHAR2(255)
+);
 
-    CREATE TABLE ttf_edges (
-      eid NUMBER(10)
-    , svid NUMBER(10)
-    , dvid NUMBER(10)
-    , el VARCHAR2(255)
-    , ep1 VARCHAR2(255)
-    );
+CREATE TABLE ttf_edges (
+  eid NUMBER(10)
+, svid NUMBER(10)
+, dvid NUMBER(10)
+, el VARCHAR2(255)
+, ep1 VARCHAR2(255)
+);
 
-    insert into ttf_nodes values (1, 'John', 'Smith');
-    insert into ttf_nodes values (2, 'Mary', 'Smith');
-    insert into ttf_edges values (1, 1, 2, 'likes', 'very much');
+insert into ttf_nodes values (1, 'John', 'Smith');
+insert into ttf_nodes values (2, 'Mary', 'Smith');
+insert into ttf_edges values (1, 1, 2, 'likes', 'very much');
+```
 
 ロード用の定義ファイル（ttf.json）を作成
 
