@@ -6,9 +6,9 @@ Oracle のグラフ分析技術には、Oracle Labs のグラフ分析フレー�
 
 ## はじめての方へ
 
-まずは、簡単に試せる Oracle Labs PGX を使ってみてください。インストール方法や簡単な使い方はこちらのスライドを参照してください。
+まずは、簡単に試せる Oracle Labs PGX を使ってみてください。インストール方法や簡単な使い方はこちらの紹介スライドを参照してください。
 
-* 紹介スライド [Oracle Labs 発！ Parallel Graph Analytics（PGX）](http://www.slideshare.net/oracle4engineer/oracle-labs-pgx)
+* [Oracle Labs 発！ Parallel Graph Analytics（PGX）](http://www.slideshare.net/oracle4engineer/oracle-labs-pgx)
 
 ## セミナー
 
