@@ -4,4 +4,4 @@
 ***
 
 
-![](https://faq.oracle.co.jp/euf/assets/themes/ord2/images/banner_od.jpg)
+[![](https://faq.oracle.co.jp/euf/assets/themes/ord2/images/banner_od.jpg)](https://faq.oracle.co.jp/app/ask/referer_id/en)
