@@ -30,3 +30,7 @@ Oracle のグラフ分析技術には、Oracle Labs のグラフ分析フレー�
 
 * [[サーバー・モードで起動する]]
 * [[Two Tables 形式からロードする]]
+
+## その他の資料
+
+* [OTube Graph Enthusiast Community](https://otube.oracle.com/channel/Graph+Enthusiast+Community/2435)
