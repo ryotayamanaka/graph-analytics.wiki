@@ -19,7 +19,7 @@ SQL> STARTUP
 
     In addition, the V column has a size of 15000, which requires the enabling of 32K VARCHAR (MAX_STRING_SIZE = EXTENDED).
 
-データベース設定用のスクリプトを実行します。
+### データベース設定用のスクリプトを実行
 
 ```
 $ cd $ORACLE_HOME/md/admin
