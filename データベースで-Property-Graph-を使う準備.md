@@ -17,7 +17,10 @@ SQL> STARTUP
 
 参考： [2.3 Property Graph Schema Objects for Oracle Database](http://docs.oracle.com/cd/E82638_01/SPGDG/using-property-graphs-oracle-database.htm#SPGDG-GUID-728A5FBC-998C-4675-9C0A-31C9195B737D)
 
-    In addition, the V column has a size of 15000, which requires the enabling of 32K VARCHAR (MAX_STRING_SIZE = EXTENDED).
+```
+In addition, the V column has a size of 15000, which requires
+the enabling of 32K VARCHAR (MAX_STRING_SIZE = EXTENDED).
+```
 
 ### データベース設定用のスクリプトを実行
 
