@@ -1,6 +1,6 @@
 Oracle Database 12c R2 (12.2.0.1) で Property Graph を使うための準備手順です。
 
-### 初期化パラメータ（max_string_size）を変更します。
+### 初期化パラメータ（max_string_size）の変更
 
 ```
 $ sqlplus / as sysdba
