@@ -30,6 +30,7 @@ Oracle のグラフ分析技術には、Oracle Labs のグラフ分析フレー�
 
 * [[データベースで Property Graph を使う準備]]
 * [[データベースで Property Graph を作成]]
+* [[データベースから PGX にデータをロードする]]
 * [[サーバー・モードで起動する]]
 * [[Two Tables 形式からロードする]]
 
