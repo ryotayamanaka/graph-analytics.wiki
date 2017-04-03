@@ -36,7 +36,7 @@
 
     Result = analyst.vertexBetweennessCentrality(G)
 
-PGQLで結果を取得します。
+PGQL で結果を取得します。
 
 ```
 G.queryPgql(" \
@@ -45,6 +45,6 @@ G.queryPgql(" \
 ").print(5)
 ```
 
-注意： 12.2.0.1でPGQLを使うためには以下のパッチを適用する必要があります。
+注意： 12.2.0.1 で PGQL を使うためには以下のパッチを適用する必要があります。
 
 * Patch 25640325: MISSING PGQL FUNCTION IN ORACLE DATABASE RELEASE 12.2.0.1
