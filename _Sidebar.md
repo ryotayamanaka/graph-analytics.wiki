@@ -2,4 +2,4 @@
 
 ***
 
-[![](https://cloud.githubusercontent.com/assets/4862919/24546408/149dc1f6-1646-11e7-9def-dba9920edd6e.jpg)](https://faq.oracle.co.jp/app/ask/referer_id/en)
+[![](https://cloud.githubusercontent.com/assets/4862919/25211506/748d5994-25c0-11e7-990d-9b7f5485482c.jpg)](https://faq.oracle.co.jp/app/ask/referer_id/en)
