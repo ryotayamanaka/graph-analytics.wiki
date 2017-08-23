@@ -8,6 +8,8 @@
 グラフをロードするための定義ファイルを作成します。
 
 ```
+$ vi /tmp/connections.json
+
 {
   "db_engine":"RDBMS",
   "jdbc_url":"jdbc:oracle:thin:@127.0.0.1:1521:orcl",
