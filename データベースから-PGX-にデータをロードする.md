@@ -25,6 +25,10 @@ $ vi /tmp/connections.json
 }
 ```
 
+PGX シェルを起動します。
+
+    sh $ORACLE_HOME/md/property_graph/pgx/bin/pgx
+
 データを PGX にロードします。
 
     G = session.readGraphWithProperties("/tmp/connections.json")
