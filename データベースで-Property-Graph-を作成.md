@@ -13,7 +13,8 @@ JAVA のパスを設定して、Groovy Shell を起動します。
 ```
 export JAVA_HOME=${ORACLE_HOME}/jdk/jre/
 export PATH=${JAVA_HOME}/bin:${PATH}
-sh $ORACLE_HOME/md/property_graph/dal/groovy/gremlin-opg-rdbms.sh
+cd $ORACLE_HOME/md/property_graph/dal/groovy
+sh gremlin-opg-rdbms.sh
 ```
 
 データベースへの接続を作成します。
