@@ -4,6 +4,7 @@
 
 ```
 CREATE USER opg_user IDENTIFIED BY oracle;
+ALTER USER opg_user QUOTA UNLIMITED ON users;
 GRANT connect, resource TO opg_user;
 CONNECT opg_user/oracle;
 ```
