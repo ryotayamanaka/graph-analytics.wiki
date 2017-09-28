@@ -20,7 +20,7 @@ Oracle のグラフ分析技術には、Oracle Labs のグラフ分析フレー�
 
 ## 製品ドキュメント
 
-* [Oracle Labs PGX (Parallel Graph Analytics)](https://docs.oracle.com/cd/E56133_01/latest/index.html)
+* [Oracle Labs PGX (Parallel Graph AnalytiX)](https://docs.oracle.com/cd/E56133_01/latest/index.html)
 * [Oracle Database Spatial and Graph Option 12c R2](http://docs.oracle.com/cd/E82638_01/SPGDG/toc.htm)
 * [Oracle Big Data Spatial and Graph 4.7](http://docs.oracle.com/cd/E86005_01/BDSPA/toc.htm)
 
