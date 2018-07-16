@@ -2,7 +2,7 @@
 
 この Wiki では、Oracle のグラフ分析技術について、ドキュメントの補足となる情報やドキュメントを参照する際に役立つ情報を日本語で記載しています。
 
-Oracle のグラフ分析技術には、Oracle Labs のグラフ分析フレームワーク PGX（Parallel Graph Analytics）の他、PGX を Oracle Database または Hadoop と連携するための製品（Oracle Spatial and Graph および Oracle Big Data Spatial and Graph）があります。
+Oracle のグラフ分析技術には、Oracle Labs が公開しているグラフ分析フレームワーク Oracle Labs PGX（Parallel Graph Analytics）の他、PGX を Oracle Database または Hadoop と連携するための製品（Oracle Spatial and Graph および Oracle Big Data Spatial and Graph）があります。
 
 ## はじめての方へ
 
