@@ -14,9 +14,7 @@ Oracle のグラフ分析技術には、Oracle Labs のグラフ分析フレー�
 
 利用事例や開発者ノウハウを収集するには、ユーザー勉強会にご参加ください。上記の資料も説明していますので、お気軽にお立ち寄りください。
 
-* [PGX ユーザー勉強会 #1 2016/12/20](https://connpass.com/event/45495/)
-* [PGX ユーザー勉強会 #2 2017/03/01](https://connpass.com/event/47637/)
-* [PGX ユーザー勉強会 #3 2017/06/02](https://connpass.com/event/51824/)
+* [PGX ユーザー勉強会](https://pgx.connpass.com/)
 
 ## 製品ドキュメント
 
